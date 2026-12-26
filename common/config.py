@@ -6,13 +6,15 @@ ROOT = Path(__file__).resolve().parent.parent
 
 # "ollama"  = real local LLM + real embeddings (the intended mode)
 # "offline" = no model needed: keyword rules + word-hashing search (demo/testing only)
-MODE = os.getenv("APP_MODE", "ollama").strip().lower()
-if MODE not in ("ollama", "offline"):
-    raise ValueError(f"APP_MODE must be 'ollama' or 'offline', got '{MODE}'")
+MODE = os.getenv("APP_MODE", "cloud").strip().lower()
+if MODE not in ("ollama", "cloud", "offline"):
+    raise ValueError(f"APP_MODE must be 'ollama', 'cloud', or 'offline', got {MODE!r}")
 
 OLLAMA_URL = os.getenv("OLLAMA_URL", "http://localhost:11434").rstrip("/")
-LLM_MODEL = os.getenv("LLM_MODEL", "llama3.2:3b")
-EMBED_MODEL = os.getenv("EMBED_MODEL", "nomic-embed-text")
+GROQ_API_KEY = os.getenv("GROQ_API_KEY", "")
+GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "")
+LLM_MODEL = os.getenv("LLM_MODEL", "llama-3.1-8b-instant")
+EMBED_MODEL = os.getenv("EMBED_MODEL", "gemini-embedding-001")
 
 DB_PATH = Path(os.getenv("DB_PATH", ROOT / "data" / "maintenance.db"))
 CHROMA_DIR = Path(os.getenv("CHROMA_DIR", ROOT / "data" / "chroma"))
