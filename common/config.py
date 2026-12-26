@@ -13,7 +13,7 @@ if MODE not in ("ollama", "cloud", "offline"):
 OLLAMA_URL = os.getenv("OLLAMA_URL", "http://localhost:11434").rstrip("/")
 GROQ_API_KEY = os.getenv("GROQ_API_KEY", "")
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "")
-LLM_MODEL = os.getenv("LLM_MODEL", "llama-3.1-8b-instant")
+LLM_MODEL = os.getenv("LLM_MODEL", "llama-3.3-70b-instant")
 EMBED_MODEL = os.getenv("EMBED_MODEL", "gemini-embedding-001")
 
 DB_PATH = Path(os.getenv("DB_PATH", ROOT / "data" / "maintenance.db"))
