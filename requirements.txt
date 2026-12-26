@@ -3,3 +3,5 @@ streamlit>=1.40,<2
 pydantic>=2.7,<3
 requests>=2.31,<3
 pytest>=8
+groq 
+google-genai
