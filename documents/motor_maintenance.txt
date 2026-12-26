@@ -1,0 +1,10 @@
+# Electric Motor Maintenance
+
+## Excessive vibration
+Common causes of excessive motor vibration are bearing damage, shaft misalignment, loose mounting bolts and rotor imbalance. Stop the motor and apply lockout/tagout before inspecting it. Check mounting bolt torque first, then coupling alignment, then bearing condition.
+
+## Overheating
+A motor may overheat because of overload, blocked cooling vents, a failed cooling fan, voltage imbalance or frequent starting. Clean the vents and fan cover, then compare the running current with the rated current on the nameplate.
+
+## Bearing care
+Grease bearings at the interval given by the motor manufacturer. Too much grease raises bearing temperature. A grinding or rumbling noise usually points to a worn or contaminated bearing.

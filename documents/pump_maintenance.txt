@@ -1,0 +1,10 @@
+# Centrifugal Pump Maintenance
+
+## Cavitation
+Cavitation sounds like gravel passing through the pump. It is caused by insufficient suction head, a clogged suction strainer, a partly closed suction valve or high liquid temperature.
+
+## Seal leakage
+A leaking mechanical seal can result from dry running, shaft misalignment, vibration or worn seal faces. Never run the pump dry. Replace damaged seals after isolating and draining the pump.
+
+## Low flow
+Low pump flow may be caused by a worn impeller, wrong rotation direction, air leaks on the suction side or a blocked discharge line.

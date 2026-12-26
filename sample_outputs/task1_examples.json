@@ -1,0 +1,52 @@
+[
+  {
+    "category": "Mechanical",
+    "priority": "High",
+    "reason": "Raised to High by safety rule ('Production has stopped'). Offline keyword rules matched mechanical terms.",
+    "id": 1,
+    "complaint": "The conveyor belt motor is making unusual noises and vibrating excessively. Production has stopped.",
+    "needs_review": false,
+    "engine": "offline-rules",
+    "created_at": "2026-12-26T05:33:50+00:00"
+  },
+  {
+    "category": "Sensor",
+    "priority": "Medium",
+    "reason": "Offline keyword rules matched sensor terms.",
+    "id": 2,
+    "complaint": "Temperature sensor reading on tank 2 keeps jumping up and down.",
+    "needs_review": false,
+    "engine": "offline-rules",
+    "created_at": "2026-12-26T05:33:50+00:00"
+  },
+  {
+    "category": "Electrical",
+    "priority": "High",
+    "reason": "Raised to High by safety rule ('Smoke'). Offline keyword rules matched electrical terms.",
+    "id": 3,
+    "complaint": "Smoke is coming from the electrical control panel.",
+    "needs_review": false,
+    "engine": "offline-rules",
+    "created_at": "2026-12-26T05:33:50+00:00"
+  },
+  {
+    "category": "Mechanical",
+    "priority": "Low",
+    "reason": "Offline keyword rules matched mechanical terms.",
+    "id": 4,
+    "complaint": "Slight noise from the fan bearing, please check during routine service.",
+    "needs_review": false,
+    "engine": "offline-rules",
+    "created_at": "2026-12-26T05:33:50+00:00"
+  },
+  {
+    "category": "Unknown",
+    "priority": "Medium",
+    "reason": "No known equipment keywords were found.",
+    "id": 5,
+    "complaint": "Machine 4 is acting strange.",
+    "needs_review": true,
+    "engine": "offline-rules",
+    "created_at": "2026-12-26T05:33:50+00:00"
+  }
+]

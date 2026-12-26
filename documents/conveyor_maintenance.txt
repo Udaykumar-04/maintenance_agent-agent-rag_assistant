@@ -1,0 +1,10 @@
+# Conveyor Maintenance
+
+## Belt mistracking
+A conveyor belt that runs to one side may have misaligned rollers, uneven loading, material build-up on pulleys or incorrect belt tension. Clean the pulleys, then adjust tracking in small steps.
+
+## Belt slipping
+Belt slip is usually caused by low tension, a worn pulley lagging, oil or water on the drive pulley, or overload. Adjust the take-up and inspect the lagging.
+
+## Gearbox noise
+Unusual noise from the conveyor gearbox can indicate low oil level, contaminated oil or damaged gear teeth. Check the oil level and look for metal particles in the oil.

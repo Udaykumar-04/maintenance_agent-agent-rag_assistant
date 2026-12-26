@@ -1,0 +1,10 @@
+# Industrial Sensor Maintenance
+
+## Erratic temperature readings
+Erratic temperature sensor readings are often caused by loose wiring, electrical noise, moisture in the probe head or a damaged thermocouple. Check the terminals and cable shielding, then compare against a calibrated reference thermometer.
+
+## Calibration
+Calibrate critical transmitters at the interval set by the site quality plan, and after any repair or replacement. Record the as-found and as-left values.
+
+## Proximity sensor not detecting
+If a proximity sensor does not detect its target, check the supply voltage, the sensing distance, dirt or metal chips on the face and the indicator LED.

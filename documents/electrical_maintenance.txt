@@ -1,0 +1,10 @@
+# Electrical System Maintenance
+
+## Circuit breaker tripping
+A circuit breaker that trips repeatedly may indicate an overload, a short circuit, a ground fault or a failing breaker. Do not keep resetting it. Isolate the circuit and have a qualified electrician find the cause.
+
+## Burning smell or smoke
+A burning smell from a control panel can come from a loose terminal, damaged insulation or an overloaded component. Disconnect power from a safe location, keep clear of the panel and call a qualified electrician.
+
+## Routine inspection
+Inspect panels for dust, moisture, discoloured terminals and damaged cable insulation. Thermal imaging under load helps to find loose connections. Only qualified personnel may open energised panels.

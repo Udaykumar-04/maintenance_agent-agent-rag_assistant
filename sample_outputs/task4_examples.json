@@ -1,0 +1,96 @@
+[
+  {
+    "question": "What are the possible causes of excessive motor vibration?",
+    "answer": "Common causes of excessive motor vibration are bearing damage, shaft misalignment, loose mounting bolts and rotor imbalance. Stop the motor and apply lockout/tagout before inspecting it.",
+    "grounded": true,
+    "engine": "offline-extractive",
+    "sources": [
+      "motor_maintenance.txt#1"
+    ],
+    "retrieved_chunks": [
+      {
+        "id": "motor_maintenance.txt#1",
+        "source": "motor_maintenance.txt",
+        "chunk": 1,
+        "text": "Electric Motor Maintenance - Excessive vibration: Common causes of excessive motor vibration are bearing damage, shaft misalignment, loose mounting bolts and rotor imbalance. Stop the motor and apply lockout/tagout before inspecting it. Check mounting bolt torque first, then coupling alignment, then bearing condition.",
+        "similarity": 0.507
+      },
+      {
+        "id": "motor_maintenance.txt#2",
+        "source": "motor_maintenance.txt",
+        "chunk": 2,
+        "text": "Electric Motor Maintenance - Overheating: A motor may overheat because of overload, blocked cooling vents, a failed cooling fan, voltage imbalance or frequent starting. Clean the vents and fan cover, then compare the running current with the rated current on the nameplate.",
+        "similarity": 0.141
+      },
+      {
+        "id": "motor_maintenance.txt#3",
+        "source": "motor_maintenance.txt",
+        "chunk": 3,
+        "text": "Electric Motor Maintenance - Bearing care: Grease bearings at the interval given by the motor manufacturer. Too much grease raises bearing temperature. A grinding or rumbling noise usually points to a worn or contaminated bearing.",
+        "similarity": 0.14
+      }
+    ]
+  },
+  {
+    "question": "Why does my circuit breaker keep tripping?",
+    "answer": "A circuit breaker that trips repeatedly may indicate an overload, a short circuit, a ground fault or a failing breaker. Do not keep resetting it. Isolate the circuit and have a qualified electrician find the cause.",
+    "grounded": true,
+    "engine": "offline-extractive",
+    "sources": [
+      "electrical_maintenance.txt#1"
+    ],
+    "retrieved_chunks": [
+      {
+        "id": "electrical_maintenance.txt#1",
+        "source": "electrical_maintenance.txt",
+        "chunk": 1,
+        "text": "Electrical System Maintenance - Circuit breaker tripping: A circuit breaker that trips repeatedly may indicate an overload, a short circuit, a ground fault or a failing breaker. Do not keep resetting it. Isolate the circuit and have a qualified electrician find the cause.",
+        "similarity": 0.671
+      },
+      {
+        "id": "electrical_maintenance.txt#2",
+        "source": "electrical_maintenance.txt",
+        "chunk": 2,
+        "text": "Electrical System Maintenance - Burning smell or smoke: A burning smell from a control panel can come from a loose terminal, damaged insulation or an overloaded component. Disconnect power from a safe location, keep clear of the panel and call a qualified electrician.",
+        "similarity": 0.087
+      },
+      {
+        "id": "pump_maintenance.txt#1",
+        "source": "pump_maintenance.txt",
+        "chunk": 1,
+        "text": "Centrifugal Pump Maintenance - Cavitation: Cavitation sounds like gravel passing through the pump. It is caused by insufficient suction head, a clogged suction strainer, a partly closed suction valve or high liquid temperature.",
+        "similarity": 0.0
+      }
+    ]
+  },
+  {
+    "question": "What is the capital of France?",
+    "answer": "I could not find sufficient information in the available maintenance documents.",
+    "grounded": false,
+    "engine": "offline-extractive",
+    "sources": [],
+    "retrieved_chunks": [
+      {
+        "id": "conveyor_maintenance.txt#1",
+        "source": "conveyor_maintenance.txt",
+        "chunk": 1,
+        "text": "Conveyor Maintenance - Belt mistracking: A conveyor belt that runs to one side may have misaligned rollers, uneven loading, material build-up on pulleys or incorrect belt tension. Clean the pulleys, then adjust tracking in small steps.",
+        "similarity": 0.0
+      },
+      {
+        "id": "pump_maintenance.txt#1",
+        "source": "pump_maintenance.txt",
+        "chunk": 1,
+        "text": "Centrifugal Pump Maintenance - Cavitation: Cavitation sounds like gravel passing through the pump. It is caused by insufficient suction head, a clogged suction strainer, a partly closed suction valve or high liquid temperature.",
+        "similarity": 0.0
+      },
+      {
+        "id": "sensor_maintenance.txt#1",
+        "source": "sensor_maintenance.txt",
+        "chunk": 1,
+        "text": "Industrial Sensor Maintenance - Erratic temperature readings: Erratic temperature sensor readings are often caused by loose wiring, electrical noise, moisture in the probe head or a damaged thermocouple. Check the terminals and cable shielding, then compare against a calibrated reference thermometer.",
+        "similarity": 0.0
+      }
+    ]
+  }
+]
